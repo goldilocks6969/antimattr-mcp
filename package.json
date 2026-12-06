@@ -1,0 +1,35 @@
+{
+  "name": "antimattr-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP demo for synthetic Antimattr thought captures",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "tsx --test --test-concurrency=1 test/**/*.test.ts",
+    "start": "node dist/src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goldilocks6969/antimattr-mcp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/goldilocks6969/antimattr-mcp/issues"
+  },
+  "homepage": "https://github.com/goldilocks6969/antimattr-mcp#readme",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
